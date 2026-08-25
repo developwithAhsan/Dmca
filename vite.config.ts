@@ -4,7 +4,7 @@ import * as path from 'node:path';
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/webXash/',
+  base: process.env.DEPLOY_TARGET === 'github' ? '/webXash/' : '/',
   plugins: [vue()],
   resolve: {
     alias: {
